@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Додати книгу</h2>
+    <form method="post" action="/add_book"> 
+        <p>Айді автора: <input type="text" name="author_id" required></p>
+        <p>Назва книги: <input type="text" name="name" required></p>
+        <p>Кількість сторінок: <input type="int" name="pages" required></p>
+        <p><button type="submit">Додати</button></p>
+    </form>
+    
+{% endblock %}

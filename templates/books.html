@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Список книг</h2>
+    <ul>
+        {% for book in books %}
+            <li>
+                {{ book.title }} (ID: {{ book.id }} {{book.parent.name}} {{book.pages}})
+                <form method="post" action="/delete-book/{{book.id}}" style="display: inline;">
+                    <button type="submit">Видалити </button>
+                </form>
+                
+            
+            </li>
+        {% endfor %}
+    </ul>
+{% endblock %}

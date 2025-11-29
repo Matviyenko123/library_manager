@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Додати автора</h2>
+    <form method="post" action="/add_author"> 
+        <p>Ім'я автора: <input type="text" name="name" required></p>
+        <p><button type="submit">Додати</button></p>
+    </form>
+    
+{% endblock %}

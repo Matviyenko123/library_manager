@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Список авторів</h2>
+    <ul>
+        {% for author in authors %}
+            <li>
+                {{ author.name }} (ID: {{ author.id }})
+                <form method="post" action="/delete-author/{{author.id}}" style="display: inline;">
+                    <button type="submit">Видалити</button>
+                </form>
+            
+            </li>
+        {% endfor %}
+    </ul>
+{% endblock %}

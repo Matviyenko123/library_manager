@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Видалити автора</h2>
+    <form method="post" action="/delete_author"> 
+        <p>Айді автора: <input type="number" name="author_id" required></p>
+        <p><button type="submit">Видалити</button></p>
+    </form>
+    
+{% endblock %}
